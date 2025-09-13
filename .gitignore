@@ -1,0 +1,9 @@
+# Ignore build artifacts
+*.class
+
+# Ignore OS-generated files
+.DS_Store
+
+# Ignore external libraries
+lib/
+
